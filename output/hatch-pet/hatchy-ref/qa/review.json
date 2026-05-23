@@ -1,0 +1,1084 @@
+{
+  "ok": false,
+  "frames_root": "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames",
+  "errors": [
+    "idle frame 00 has 906 non-transparent pixels close to the chroma key",
+    "idle frame 01 has 871 non-transparent pixels close to the chroma key",
+    "idle frame 02 has 881 non-transparent pixels close to the chroma key",
+    "idle frame 03 has 824 non-transparent pixels close to the chroma key",
+    "idle frame 04 has 818 non-transparent pixels close to the chroma key",
+    "idle frame 05 has 863 non-transparent pixels close to the chroma key",
+    "running-right frame 00 has 1640 non-transparent pixels close to the chroma key",
+    "running-right frame 01 has 1676 non-transparent pixels close to the chroma key",
+    "running-right frame 02 has 1817 non-transparent pixels close to the chroma key",
+    "running-right frame 03 has 2152 non-transparent pixels close to the chroma key",
+    "running-right frame 04 has 2150 non-transparent pixels close to the chroma key",
+    "running-right frame 05 has 1971 non-transparent pixels close to the chroma key",
+    "running-right frame 06 has 2044 non-transparent pixels close to the chroma key",
+    "running-right frame 07 has 2299 non-transparent pixels close to the chroma key",
+    "running-left frame 00 has 1263 non-transparent pixels close to the chroma key",
+    "running-left frame 01 has 1252 non-transparent pixels close to the chroma key",
+    "running-left frame 02 has 1317 non-transparent pixels close to the chroma key",
+    "running-left frame 03 has 1276 non-transparent pixels close to the chroma key",
+    "running-left frame 04 has 1333 non-transparent pixels close to the chroma key",
+    "running-left frame 05 has 1363 non-transparent pixels close to the chroma key",
+    "running-left frame 06 has 1391 non-transparent pixels close to the chroma key",
+    "running-left frame 07 has 1252 non-transparent pixels close to the chroma key",
+    "waving frame 01 has 835 non-transparent pixels close to the chroma key",
+    "waving frame 02 has 847 non-transparent pixels close to the chroma key",
+    "waving frame 03 has 808 non-transparent pixels close to the chroma key",
+    "jumping frame 00 has 2594 non-transparent pixels close to the chroma key",
+    "jumping frame 01 has 1390 non-transparent pixels close to the chroma key",
+    "jumping frame 02 has 1600 non-transparent pixels close to the chroma key",
+    "jumping frame 03 has 1643 non-transparent pixels close to the chroma key",
+    "jumping frame 04 has 2574 non-transparent pixels close to the chroma key",
+    "failed frame 00 has 1123 non-transparent pixels close to the chroma key",
+    "failed frame 01 has 976 non-transparent pixels close to the chroma key",
+    "failed frame 02 has 1051 non-transparent pixels close to the chroma key",
+    "failed frame 03 has 944 non-transparent pixels close to the chroma key",
+    "failed frame 04 has 943 non-transparent pixels close to the chroma key",
+    "failed frame 05 has 933 non-transparent pixels close to the chroma key",
+    "failed frame 06 has 892 non-transparent pixels close to the chroma key",
+    "failed frame 07 has 947 non-transparent pixels close to the chroma key",
+    "waiting frame 00 has 1222 non-transparent pixels close to the chroma key",
+    "waiting frame 01 has 1358 non-transparent pixels close to the chroma key",
+    "waiting frame 02 has 1308 non-transparent pixels close to the chroma key",
+    "waiting frame 03 has 1165 non-transparent pixels close to the chroma key",
+    "waiting frame 04 has 1161 non-transparent pixels close to the chroma key",
+    "waiting frame 05 has 1133 non-transparent pixels close to the chroma key",
+    "running frame 00 has 1427 non-transparent pixels close to the chroma key",
+    "running frame 01 has 2057 non-transparent pixels close to the chroma key",
+    "running frame 02 has 1524 non-transparent pixels close to the chroma key",
+    "running frame 03 has 1493 non-transparent pixels close to the chroma key",
+    "running frame 04 has 1743 non-transparent pixels close to the chroma key",
+    "running frame 05 has 1803 non-transparent pixels close to the chroma key",
+    "review frame 00 has 1256 non-transparent pixels close to the chroma key",
+    "review frame 01 has 1393 non-transparent pixels close to the chroma key",
+    "review frame 02 has 1121 non-transparent pixels close to the chroma key",
+    "review frame 03 has 1224 non-transparent pixels close to the chroma key",
+    "review frame 04 has 1219 non-transparent pixels close to the chroma key",
+    "review frame 05 has 1198 non-transparent pixels close to the chroma key"
+  ],
+  "warnings": [],
+  "rows": [
+    {
+      "state": "idle",
+      "expected_frames": 6,
+      "actual_frames": 6,
+      "extraction_method": "components",
+      "ok": false,
+      "errors": [
+        "idle frame 00 has 906 non-transparent pixels close to the chroma key",
+        "idle frame 01 has 871 non-transparent pixels close to the chroma key",
+        "idle frame 02 has 881 non-transparent pixels close to the chroma key",
+        "idle frame 03 has 824 non-transparent pixels close to the chroma key",
+        "idle frame 04 has 818 non-transparent pixels close to the chroma key",
+        "idle frame 05 has 863 non-transparent pixels close to the chroma key"
+      ],
+      "warnings": [],
+      "frames": [
+        {
+          "index": 0,
+          "file": "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\idle\\00.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 11481,
+          "bbox": [
+            44,
+            5,
+            148,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 906
+        },
+        {
+          "index": 1,
+          "file": "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\idle\\01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 11964,
+          "bbox": [
+            46,
+            5,
+            146,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 871
+        },
+        {
+          "index": 2,
+          "file": "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\idle\\02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 11510,
+          "bbox": [
+            45,
+            5,
+            146,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 881
+        },
+        {
+          "index": 3,
+          "file": "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\idle\\03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 11708,
+          "bbox": [
+            47,
+            5,
+            145,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 824
+        },
+        {
+          "index": 4,
+          "file": "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\idle\\04.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 11330,
+          "bbox": [
+            47,
+            5,
+            145,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 818
+        },
+        {
+          "index": 5,
+          "file": "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\idle\\05.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 11459,
+          "bbox": [
+            45,
+            5,
+            147,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 863
+        }
+      ]
+    },
+    {
+      "state": "running-right",
+      "expected_frames": 8,
+      "actual_frames": 8,
+      "extraction_method": "components",
+      "ok": false,
+      "errors": [
+        "running-right frame 00 has 1640 non-transparent pixels close to the chroma key",
+        "running-right frame 01 has 1676 non-transparent pixels close to the chroma key",
+        "running-right frame 02 has 1817 non-transparent pixels close to the chroma key",
+        "running-right frame 03 has 2152 non-transparent pixels close to the chroma key",
+        "running-right frame 04 has 2150 non-transparent pixels close to the chroma key",
+        "running-right frame 05 has 1971 non-transparent pixels close to the chroma key",
+        "running-right frame 06 has 2044 non-transparent pixels close to the chroma key",
+        "running-right frame 07 has 2299 non-transparent pixels close to the chroma key"
+      ],
+      "warnings": [],
+      "frames": [
+        {
+          "index": 0,
+          "file": "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\running-right\\00.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 11406,
+          "bbox": [
+            46,
+            5,
+            146,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 1640
+        },
+        {
+          "index": 1,
+          "file": "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\running-right\\01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 11133,
+          "bbox": [
+            36,
+            5,
+            155,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 1676
+        },
+        {
+          "index": 2,
+          "file": "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\running-right\\02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 12998,
+          "bbox": [
+            17,
+            5,
+            175,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 1817
+        },
+        {
+          "index": 3,
+          "file": "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\running-right\\03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 12762,
+          "bbox": [
+            16,
+            5,
+            176,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 2152
+        },
+        {
+          "index": 4,
+          "file": "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\running-right\\04.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 14425,
+          "bbox": [
+            11,
+            5,
+            181,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 2150
+        },
+        {
+          "index": 5,
+          "file": "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\running-right\\05.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 12526,
+          "bbox": [
+            11,
+            5,
+            181,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 1971
+        },
+        {
+          "index": 6,
+          "file": "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\running-right\\06.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 12500,
+          "bbox": [
+            16,
+            5,
+            175,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 2044
+        },
+        {
+          "index": 7,
+          "file": "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\running-right\\07.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 13078,
+          "bbox": [
+            7,
+            5,
+            185,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 2299
+        }
+      ]
+    },
+    {
+      "state": "running-left",
+      "expected_frames": 8,
+      "actual_frames": 8,
+      "extraction_method": "components",
+      "ok": false,
+      "errors": [
+        "running-left frame 00 has 1263 non-transparent pixels close to the chroma key",
+        "running-left frame 01 has 1252 non-transparent pixels close to the chroma key",
+        "running-left frame 02 has 1317 non-transparent pixels close to the chroma key",
+        "running-left frame 03 has 1276 non-transparent pixels close to the chroma key",
+        "running-left frame 04 has 1333 non-transparent pixels close to the chroma key",
+        "running-left frame 05 has 1363 non-transparent pixels close to the chroma key",
+        "running-left frame 06 has 1391 non-transparent pixels close to the chroma key",
+        "running-left frame 07 has 1252 non-transparent pixels close to the chroma key"
+      ],
+      "warnings": [],
+      "frames": [
+        {
+          "index": 0,
+          "file": "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\running-left\\00.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 11818,
+          "bbox": [
+            10,
+            5,
+            181,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 1263
+        },
+        {
+          "index": 1,
+          "file": "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\running-left\\01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 11413,
+          "bbox": [
+            18,
+            5,
+            174,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 1252
+        },
+        {
+          "index": 2,
+          "file": "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\running-left\\02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 12964,
+          "bbox": [
+            14,
+            5,
+            177,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 1317
+        },
+        {
+          "index": 3,
+          "file": "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\running-left\\03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 11573,
+          "bbox": [
+            21,
+            5,
+            171,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 1276
+        },
+        {
+          "index": 4,
+          "file": "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\running-left\\04.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 12192,
+          "bbox": [
+            23,
+            5,
+            169,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 1333
+        },
+        {
+          "index": 5,
+          "file": "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\running-left\\05.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 12490,
+          "bbox": [
+            23,
+            5,
+            169,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 1363
+        },
+        {
+          "index": 6,
+          "file": "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\running-left\\06.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 12197,
+          "bbox": [
+            25,
+            5,
+            166,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 1391
+        },
+        {
+          "index": 7,
+          "file": "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\running-left\\07.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 11787,
+          "bbox": [
+            36,
+            5,
+            156,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 1252
+        }
+      ]
+    },
+    {
+      "state": "waving",
+      "expected_frames": 4,
+      "actual_frames": 4,
+      "extraction_method": "components",
+      "ok": false,
+      "errors": [
+        "waving frame 01 has 835 non-transparent pixels close to the chroma key",
+        "waving frame 02 has 847 non-transparent pixels close to the chroma key",
+        "waving frame 03 has 808 non-transparent pixels close to the chroma key"
+      ],
+      "warnings": [],
+      "frames": [
+        {
+          "index": 0,
+          "file": "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\waving\\00.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 11275,
+          "bbox": [
+            44,
+            5,
+            148,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 730
+        },
+        {
+          "index": 1,
+          "file": "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\waving\\01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 11676,
+          "bbox": [
+            38,
+            5,
+            154,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 835
+        },
+        {
+          "index": 2,
+          "file": "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\waving\\02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 11814,
+          "bbox": [
+            38,
+            5,
+            153,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 847
+        },
+        {
+          "index": 3,
+          "file": "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\waving\\03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 11660,
+          "bbox": [
+            40,
+            5,
+            151,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 808
+        }
+      ]
+    },
+    {
+      "state": "jumping",
+      "expected_frames": 5,
+      "actual_frames": 5,
+      "extraction_method": "components",
+      "ok": false,
+      "errors": [
+        "jumping frame 00 has 2594 non-transparent pixels close to the chroma key",
+        "jumping frame 01 has 1390 non-transparent pixels close to the chroma key",
+        "jumping frame 02 has 1600 non-transparent pixels close to the chroma key",
+        "jumping frame 03 has 1643 non-transparent pixels close to the chroma key",
+        "jumping frame 04 has 2574 non-transparent pixels close to the chroma key"
+      ],
+      "warnings": [],
+      "frames": [
+        {
+          "index": 0,
+          "file": "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\jumping\\00.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 19940,
+          "bbox": [
+            7,
+            5,
+            184,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 2594
+        },
+        {
+          "index": 1,
+          "file": "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\jumping\\01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 11032,
+          "bbox": [
+            42,
+            5,
+            150,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 1390
+        },
+        {
+          "index": 2,
+          "file": "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\jumping\\02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 10815,
+          "bbox": [
+            35,
+            5,
+            156,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 1600
+        },
+        {
+          "index": 3,
+          "file": "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\jumping\\03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 12664,
+          "bbox": [
+            35,
+            5,
+            156,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 1643
+        },
+        {
+          "index": 4,
+          "file": "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\jumping\\04.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 19760,
+          "bbox": [
+            7,
+            5,
+            184,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 2574
+        }
+      ]
+    },
+    {
+      "state": "failed",
+      "expected_frames": 8,
+      "actual_frames": 8,
+      "extraction_method": "components",
+      "ok": false,
+      "errors": [
+        "failed frame 00 has 1123 non-transparent pixels close to the chroma key",
+        "failed frame 01 has 976 non-transparent pixels close to the chroma key",
+        "failed frame 02 has 1051 non-transparent pixels close to the chroma key",
+        "failed frame 03 has 944 non-transparent pixels close to the chroma key",
+        "failed frame 04 has 943 non-transparent pixels close to the chroma key",
+        "failed frame 05 has 933 non-transparent pixels close to the chroma key",
+        "failed frame 06 has 892 non-transparent pixels close to the chroma key",
+        "failed frame 07 has 947 non-transparent pixels close to the chroma key"
+      ],
+      "warnings": [],
+      "frames": [
+        {
+          "index": 0,
+          "file": "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\failed\\00.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 12059,
+          "bbox": [
+            42,
+            5,
+            149,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 1123
+        },
+        {
+          "index": 1,
+          "file": "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\failed\\01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 11416,
+          "bbox": [
+            46,
+            5,
+            146,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 976
+        },
+        {
+          "index": 2,
+          "file": "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\failed\\02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 11844,
+          "bbox": [
+            42,
+            5,
+            150,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 1051
+        },
+        {
+          "index": 3,
+          "file": "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\failed\\03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 11671,
+          "bbox": [
+            43,
+            5,
+            148,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 944
+        },
+        {
+          "index": 4,
+          "file": "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\failed\\04.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 11725,
+          "bbox": [
+            43,
+            5,
+            149,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 943
+        },
+        {
+          "index": 5,
+          "file": "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\failed\\05.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 11319,
+          "bbox": [
+            49,
+            5,
+            143,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 933
+        },
+        {
+          "index": 6,
+          "file": "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\failed\\06.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 11487,
+          "bbox": [
+            49,
+            5,
+            143,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 892
+        },
+        {
+          "index": 7,
+          "file": "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\failed\\07.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 11591,
+          "bbox": [
+            46,
+            5,
+            145,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 947
+        }
+      ]
+    },
+    {
+      "state": "waiting",
+      "expected_frames": 6,
+      "actual_frames": 6,
+      "extraction_method": "components",
+      "ok": false,
+      "errors": [
+        "waiting frame 00 has 1222 non-transparent pixels close to the chroma key",
+        "waiting frame 01 has 1358 non-transparent pixels close to the chroma key",
+        "waiting frame 02 has 1308 non-transparent pixels close to the chroma key",
+        "waiting frame 03 has 1165 non-transparent pixels close to the chroma key",
+        "waiting frame 04 has 1161 non-transparent pixels close to the chroma key",
+        "waiting frame 05 has 1133 non-transparent pixels close to the chroma key"
+      ],
+      "warnings": [],
+      "frames": [
+        {
+          "index": 0,
+          "file": "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\waiting\\00.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 11565,
+          "bbox": [
+            46,
+            5,
+            146,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 1222
+        },
+        {
+          "index": 1,
+          "file": "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\waiting\\01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 11881,
+          "bbox": [
+            46,
+            5,
+            146,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 1358
+        },
+        {
+          "index": 2,
+          "file": "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\waiting\\02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 11531,
+          "bbox": [
+            46,
+            5,
+            146,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 1308
+        },
+        {
+          "index": 3,
+          "file": "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\waiting\\03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 11119,
+          "bbox": [
+            47,
+            5,
+            145,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 1165
+        },
+        {
+          "index": 4,
+          "file": "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\waiting\\04.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 11106,
+          "bbox": [
+            47,
+            5,
+            144,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 1161
+        },
+        {
+          "index": 5,
+          "file": "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\waiting\\05.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 11079,
+          "bbox": [
+            45,
+            5,
+            147,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 1133
+        }
+      ]
+    },
+    {
+      "state": "running",
+      "expected_frames": 6,
+      "actual_frames": 6,
+      "extraction_method": "components",
+      "ok": false,
+      "errors": [
+        "running frame 00 has 1427 non-transparent pixels close to the chroma key",
+        "running frame 01 has 2057 non-transparent pixels close to the chroma key",
+        "running frame 02 has 1524 non-transparent pixels close to the chroma key",
+        "running frame 03 has 1493 non-transparent pixels close to the chroma key",
+        "running frame 04 has 1743 non-transparent pixels close to the chroma key",
+        "running frame 05 has 1803 non-transparent pixels close to the chroma key"
+      ],
+      "warnings": [],
+      "frames": [
+        {
+          "index": 0,
+          "file": "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\running\\00.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 13446,
+          "bbox": [
+            38,
+            5,
+            153,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 1427
+        },
+        {
+          "index": 1,
+          "file": "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\running\\01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 12895,
+          "bbox": [
+            37,
+            5,
+            154,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 2057
+        },
+        {
+          "index": 2,
+          "file": "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\running\\02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 12966,
+          "bbox": [
+            42,
+            5,
+            149,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 1524
+        },
+        {
+          "index": 3,
+          "file": "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\running\\03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 12225,
+          "bbox": [
+            45,
+            5,
+            147,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 1493
+        },
+        {
+          "index": 4,
+          "file": "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\running\\04.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 13207,
+          "bbox": [
+            41,
+            5,
+            150,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 1743
+        },
+        {
+          "index": 5,
+          "file": "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\running\\05.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 12303,
+          "bbox": [
+            44,
+            5,
+            148,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 1803
+        }
+      ]
+    },
+    {
+      "state": "review",
+      "expected_frames": 6,
+      "actual_frames": 6,
+      "extraction_method": "components",
+      "ok": false,
+      "errors": [
+        "review frame 00 has 1256 non-transparent pixels close to the chroma key",
+        "review frame 01 has 1393 non-transparent pixels close to the chroma key",
+        "review frame 02 has 1121 non-transparent pixels close to the chroma key",
+        "review frame 03 has 1224 non-transparent pixels close to the chroma key",
+        "review frame 04 has 1219 non-transparent pixels close to the chroma key",
+        "review frame 05 has 1198 non-transparent pixels close to the chroma key"
+      ],
+      "warnings": [],
+      "frames": [
+        {
+          "index": 0,
+          "file": "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\review\\00.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 9383,
+          "bbox": [
+            50,
+            5,
+            142,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 1256
+        },
+        {
+          "index": 1,
+          "file": "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\review\\01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 9717,
+          "bbox": [
+            46,
+            5,
+            145,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 1393
+        },
+        {
+          "index": 2,
+          "file": "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\review\\02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 10175,
+          "bbox": [
+            46,
+            5,
+            145,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 1121
+        },
+        {
+          "index": 3,
+          "file": "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\review\\03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 9874,
+          "bbox": [
+            45,
+            5,
+            147,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 1224
+        },
+        {
+          "index": 4,
+          "file": "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\review\\04.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 9932,
+          "bbox": [
+            45,
+            5,
+            146,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 1219
+        },
+        {
+          "index": 5,
+          "file": "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\review\\05.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 10126,
+          "bbox": [
+            44,
+            5,
+            147,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 1198
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "ok": true,
+  "chroma_key": {
+    "hex": "#FF00FF",
+    "rgb": [
+      255,
+      0,
+      255
+    ],
+    "threshold": 96.0
+  },
+  "rows": [
+    {
+      "state": "idle",
+      "frames": [
+        "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\idle\\00.png",
+        "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\idle\\01.png",
+        "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\idle\\02.png",
+        "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\idle\\03.png",
+        "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\idle\\04.png",
+        "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\idle\\05.png"
+      ],
+      "method": "components"
+    },
+    {
+      "state": "running-right",
+      "frames": [
+        "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\running-right\\00.png",
+        "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\running-right\\01.png",
+        "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\running-right\\02.png",
+        "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\running-right\\03.png",
+        "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\running-right\\04.png",
+        "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\running-right\\05.png",
+        "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\running-right\\06.png",
+        "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\running-right\\07.png"
+      ],
+      "method": "components"
+    },
+    {
+      "state": "running-left",
+      "frames": [
+        "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\running-left\\00.png",
+        "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\running-left\\01.png",
+        "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\running-left\\02.png",
+        "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\running-left\\03.png",
+        "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\running-left\\04.png",
+        "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\running-left\\05.png",
+        "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\running-left\\06.png",
+        "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\running-left\\07.png"
+      ],
+      "method": "components"
+    },
+    {
+      "state": "waving",
+      "frames": [
+        "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\waving\\00.png",
+        "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\waving\\01.png",
+        "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\waving\\02.png",
+        "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\waving\\03.png"
+      ],
+      "method": "components"
+    },
+    {
+      "state": "jumping",
+      "frames": [
+        "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\jumping\\00.png",
+        "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\jumping\\01.png",
+        "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\jumping\\02.png",
+        "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\jumping\\03.png",
+        "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\jumping\\04.png"
+      ],
+      "method": "components"
+    },
+    {
+      "state": "failed",
+      "frames": [
+        "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\failed\\00.png",
+        "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\failed\\01.png",
+        "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\failed\\02.png",
+        "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\failed\\03.png",
+        "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\failed\\04.png",
+        "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\failed\\05.png",
+        "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\failed\\06.png",
+        "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\failed\\07.png"
+      ],
+      "method": "components"
+    },
+    {
+      "state": "waiting",
+      "frames": [
+        "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\waiting\\00.png",
+        "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\waiting\\01.png",
+        "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\waiting\\02.png",
+        "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\waiting\\03.png",
+        "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\waiting\\04.png",
+        "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\waiting\\05.png"
+      ],
+      "method": "components"
+    },
+    {
+      "state": "running",
+      "frames": [
+        "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\running\\00.png",
+        "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\running\\01.png",
+        "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\running\\02.png",
+        "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\running\\03.png",
+        "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\running\\04.png",
+        "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\running\\05.png"
+      ],
+      "method": "components"
+    },
+    {
+      "state": "review",
+      "frames": [
+        "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\review\\00.png",
+        "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\review\\01.png",
+        "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\review\\02.png",
+        "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\review\\03.png",
+        "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\review\\04.png",
+        "E:\\\u5c0f\u7a0b\u5e8f\u5f00\u53d1\\\u6821\u56ed\u670d\u52a1\u5c0f\u7a0b\u5e8f\\output\\hatch-pet\\hatchy-ref\\frames\\review\\05.png"
+      ],
+      "method": "components"
+    }
+  ]
+}
