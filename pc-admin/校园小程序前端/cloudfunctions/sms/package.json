@@ -1,0 +1,10 @@
+{
+  "name": "sms",
+  "version": "1.0.0",
+  "description": "短信验证码云函数（手机号验证码：OpenID + 手机号 + 宿舍号身份绑定）",
+  "main": "index.js",
+  "dependencies": {
+    "wx-server-sdk": "~2.6.3",
+    "tencentcloud-sdk-nodejs-sms": "^4.0.0"
+  }
+}

@@ -1,0 +1,23 @@
+<view class="splash">
+  <!-- 背景装饰光斑 -->
+  <view class="splash-orb splash-orb--one"></view>
+  <view class="splash-orb splash-orb--two"></view>
+  <view class="splash-orb splash-orb--three"></view>
+
+  <view class="splash-main">
+    <view class="logo-wrap">
+      <image class="logo-icon" src="/assets/home-icons/feature-package.png" mode="aspectFit" />
+    </view>
+    <text class="app-name">校园生活服务</text>
+    <text class="app-slogan">取件码 · 一键查询</text>
+  </view>
+
+  <view class="splash-footer">
+    <view class="loading-dots">
+      <view class="dot"></view>
+      <view class="dot"></view>
+      <view class="dot"></view>
+    </view>
+    <text class="loading-text">正在进入取件查询…</text>
+  </view>
+</view>

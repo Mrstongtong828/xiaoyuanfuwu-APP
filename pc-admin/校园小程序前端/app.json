@@ -1,0 +1,24 @@
+{
+  "pages": [
+    "pages/home/home",
+    "pages/pickup/list/list",
+    "pages/pickup/result/result",
+    "pages/pickup/history/history",
+    "pages/pickup/favorites/favorites",
+    "pages/mine/mine/mine",
+    "pages/membership/membership",
+    "pages/guide/guide",
+    "pages/login/login"
+  ],
+  "window": {
+    "backgroundTextStyle": "light",
+    "navigationBarBackgroundColor": "#ffffff",
+    "navigationBarTitleText": "取件码查询",
+    "navigationBarTextStyle": "black",
+    "navigationStyle": "custom"
+  },
+  "usingComponents": {},
+  "style": "v2",
+  "sitemapLocation": "sitemap.json",
+  "lazyCodeLoading": "requiredComponents"
+}

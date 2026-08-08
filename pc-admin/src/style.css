@@ -1,0 +1,305 @@
+/* ===== Claude Native / Night Ops 主题 token ===== */
+:root {
+  --el-color-primary: #c76647;
+  --el-color-primary-light-3: #d58e73;
+  --el-color-primary-light-5: #e1b19e;
+  --el-color-primary-light-7: #efd4c8;
+  --el-color-primary-light-8: #f5e4dd;
+  --el-color-primary-light-9: #faf1ed;
+  --el-color-primary-dark-2: #a84d35;
+
+  --surface-0: #f4f2ee;
+  --surface-1: #fbfaf8;
+  --surface-2: #ffffff;
+  --surface-muted: #efede8;
+  --sidebar-surface: #f0efeb;
+  --line: #e4e1db;
+  --line-strong: #d8d4cc;
+  --text-1: #20221f;
+  --text-2: #5f635b;
+  --text-3: #8e9289;
+  --accent: #c76647;
+  --accent-strong: #a84d35;
+  --accent-soft: #f4e3dc;
+  --success: #3f8068;
+  --shadow-soft: 0 10px 30px rgba(43, 40, 35, 0.06);
+  --shadow-hover: 0 14px 34px rgba(43, 40, 35, 0.11);
+}
+
+:root[data-theme='dark'] {
+  --el-color-primary: #d67658;
+  --el-color-primary-light-3: #df8f75;
+  --el-color-primary-light-5: #e7aa95;
+  --el-color-primary-light-7: #603a30;
+  --el-color-primary-light-8: #3b2924;
+  --el-color-primary-light-9: #2b211f;
+  --el-color-primary-dark-2: #b65e42;
+
+  --surface-0: #171816;
+  --surface-1: #1c1e1b;
+  --surface-2: #222420;
+  --surface-muted: #292b27;
+  --sidebar-surface: #111210;
+  --line: #2d302b;
+  --line-strong: #3a3d37;
+  --text-1: #f4f0e8;
+  --text-2: #c3c4bc;
+  --text-3: #858980;
+  --accent: #d67658;
+  --accent-strong: #eb8a68;
+  --accent-soft: #3a2924;
+  --success: #78a88f;
+  --shadow-soft: 0 10px 30px rgba(0, 0, 0, 0.16);
+  --shadow-hover: 0 14px 34px rgba(0, 0, 0, 0.25);
+}
+
+/* ===== Reset ===== */
+html, body, div, span, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+abbr, address, cite, code,
+del, dfn, em, img, ins, kbd, q, samp,
+small, strong, sub, sup, var,
+b, i,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, figcaption, figure,
+footer, header, hgroup, menu, nav, section, summary,
+time, mark, audio, video {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  outline: 0;
+  vertical-align: baseline;
+  background: transparent;
+}
+
+a {
+  text-decoration: none;
+}
+
+li {
+  list-style: none;
+}
+
+body {
+  height: 100vh;
+  background-color: var(--surface-0);
+  font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  color: var(--text-1);
+  transition: background-color var(--td-duration-moderate) var(--td-easing-standard), color var(--td-duration-moderate) var(--td-easing-standard);
+}
+
+#app {
+  height: 100%;
+}
+
+.el-header {
+  height: 50px !important;
+  padding: 0 !important;
+  box-shadow: 0px 1px 1px rgba(0, 0, 0, 0.05);
+  border-bottom: 1px solid var(--line);
+}
+
+/* 滚动条美化 */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--line-strong);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-3);
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* ===== TDesign Motion 组件级微交互 ===== */
+
+/* 按钮微交互：悬浮上浮 + 按下缩放 */
+.el-button {
+  transition: transform var(--td-duration-base) var(--td-easing-standard),
+    box-shadow var(--td-duration-base) var(--td-easing-standard),
+    background-color var(--td-duration-base) var(--td-easing-standard),
+    border-color var(--td-duration-base) var(--td-easing-standard);
+}
+
+.el-button:not(.is-disabled):hover {
+  transform: translateY(-1px);
+}
+
+.el-button:not(.is-disabled):active {
+  transform: translateY(0) scale(0.98);
+}
+
+/* 主按钮悬浮阴影增强 */
+.el-button--primary:not(.is-disabled):hover {
+  box-shadow: 0 4px 12px color-mix(in srgb, var(--accent) 28%, transparent);
+}
+
+/* 卡片入场动画 */
+.el-card {
+  animation: td-card-enter var(--td-duration-moderate) var(--td-easing-ease-out)
+    both;
+}
+
+/* 对话框过渡增强（Z 轴运动） */
+.el-dialog {
+  transition: transform var(--td-duration-slow) var(--td-easing-ease-out),
+    opacity var(--td-duration-moderate) var(--td-easing-ease-out) !important;
+}
+
+/* 抽屉过渡增强 */
+.el-drawer {
+  transition: transform var(--td-duration-slow) var(--td-easing-ease-out) !important;
+}
+
+/* 表格行悬浮过渡 */
+.el-table__row {
+  transition: background-color var(--td-duration-base)
+    var(--td-easing-standard);
+}
+
+/* 输入框聚焦过渡 */
+.el-input__wrapper {
+  transition: box-shadow var(--td-duration-base) var(--td-easing-standard) !important;
+}
+
+/* 标签淡入 */
+.el-tag {
+  animation: td-fade-in var(--td-duration-base) var(--td-easing-ease-out) both;
+}
+
+/* 消息提示入场（Z 轴运动） */
+.el-message {
+  animation: td-slide-z var(--td-duration-moderate) var(--td-easing-ease-out) !important;
+}
+
+/* 通知入场 */
+.el-notification {
+  animation: td-slide-x var(--td-duration-moderate) var(--td-easing-ease-out) !important;
+}
+
+/* 下拉菜单入场（容器转换） */
+.el-select-dropdown {
+  animation: td-container-expand var(--td-duration-moderate)
+    var(--td-easing-ease-out) both;
+}
+
+.el-dropdown-menu {
+  animation: td-container-expand var(--td-duration-moderate)
+    var(--td-easing-ease-out) both;
+}
+
+/* 分页器交互 */
+.el-pagination .el-pager li {
+  transition: all var(--td-duration-base) var(--td-easing-standard);
+}
+
+/* 进度条动画 */
+.el-progress-bar__outer {
+  transition: width var(--td-duration-slow) var(--td-easing-standard) !important;
+}
+
+/* 折叠面板过渡 */
+.el-collapse-item__wrap {
+  transition: height var(--td-duration-moderate) var(--td-easing-standard) !important;
+}
+
+/* Tab 切换指示器过渡 */
+.el-tabs__active-bar {
+  transition: transform var(--td-duration-moderate) var(--td-easing-standard),
+    width var(--td-duration-moderate) var(--td-easing-standard) !important;
+}
+
+/* 开关过渡 */
+.el-switch__core {
+  transition: border-color var(--td-duration-base) var(--td-easing-standard),
+    background-color var(--td-duration-base) var(--td-easing-standard) !important;
+}
+
+/* 遮罩层淡入 */
+.el-overlay {
+  transition: opacity var(--td-duration-base) var(--td-easing-ease-out) !important;
+}
+
+/* ===== Element Plus 组件表面跟随主题 ===== */
+.el-card,
+.el-table,
+.el-table__expanded-cell,
+.el-dialog,
+.el-drawer,
+.el-popover,
+.el-dropdown-menu,
+.el-select-dropdown,
+.el-message-box,
+.el-pagination button,
+.el-pagination .el-pager li {
+  background-color: var(--surface-2);
+  color: var(--text-1);
+  border-color: var(--line);
+}
+
+.el-table th.el-table__cell,
+.el-table tr,
+.el-table td.el-table__cell,
+.el-table--enable-row-hover .el-table__body tr:hover > td.el-table__cell {
+  background-color: var(--surface-2);
+  border-color: var(--line);
+  color: var(--text-2);
+}
+
+.el-table th.el-table__cell {
+  background-color: var(--surface-muted);
+  color: var(--text-2);
+}
+
+.el-input__wrapper,
+.el-textarea__inner,
+.el-select .el-input__wrapper,
+.el-date-editor.el-input__wrapper {
+  background-color: var(--surface-2);
+  box-shadow: 0 0 0 1px var(--line) inset;
+}
+
+.el-input__inner,
+.el-textarea__inner,
+.el-select__placeholder,
+.el-form-item__label,
+.el-dialog__title,
+.el-message-box__title,
+.el-dropdown-menu__item {
+  color: var(--text-1);
+}
+
+.el-input__inner::placeholder,
+.el-textarea__inner::placeholder {
+  color: var(--text-3);
+}
+
+.el-dialog__header,
+.el-dialog__body,
+.el-dialog__footer,
+.el-drawer__header,
+.el-drawer__body,
+.el-message-box__header,
+.el-message-box__content,
+.el-message-box__btns {
+  background-color: var(--surface-2);
+}
+
+.el-divider,
+.el-dropdown-menu__item--divided:before {
+  border-color: var(--line);
+}
+
+.v-enter-active,
+.v-leave-active {
+  transition: opacity var(--td-duration-base) var(--td-easing-standard);
+}

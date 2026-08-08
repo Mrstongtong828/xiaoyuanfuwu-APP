@@ -1,0 +1,9 @@
+{
+  "name": "campus-miniprogram",
+  "version": "1.0.0",
+  "description": "校园生活服务小程序",
+  "private": true,
+  "dependencies": {
+    "tdesign-miniprogram": "^1.0.0"
+  }
+}

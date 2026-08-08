@@ -1,0 +1,9 @@
+{
+  "name": "membership",
+  "version": "1.0.0",
+  "description": "会员与计费系统云函数（半自动模式：充值审核 / 会员开通 / 免费额度）",
+  "main": "index.js",
+  "dependencies": {
+    "wx-server-sdk": "~2.6.3"
+  }
+}

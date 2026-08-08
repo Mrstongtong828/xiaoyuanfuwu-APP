@@ -1,0 +1,140 @@
+/**app.wxss**/
+
+/* TDesign 主题变量 */
+@import "/miniprogram_npm/tdesign-miniprogram/common/style/index.wxss";
+
+page {
+  /* 主题色 */
+  --td-brand-color: #fa541c;
+  --td-brand-color-hover: #d4380d;
+  --td-brand-color-active: #cf1322;
+  --td-brand-color-light: #fff2e8;
+  --td-brand-color-light-hover: #ffd8bf;
+  
+  /* 文字颜色 */
+  --td-text-color-primary: rgba(0, 0, 0, 0.9);
+  --td-text-color-secondary: rgba(0, 0, 0, 0.6);
+  --td-text-color-placeholder: rgba(0, 0, 0, 0.4);
+  --td-text-color-anti: #fff;
+  
+  /* 背景颜色 */
+  --td-bg-color-page: #f5f5f5;
+  --td-bg-color-container: #fff;
+  --td-bg-color-container-hover: #f3f3f3;
+  --td-bg-color-container-active: #e7e7e7;
+  --td-bg-color-secondarycontainer: #f3f3f3;
+  --td-bg-color-secondarycontainer-hover: #e7e7e7;
+  --td-bg-color-secondarycontainer-active: #dcdcdc;
+  
+  /* 组件颜色 */
+  --td-component-stroke: #dcdcdc;
+  --td-component-border: #e7e7e7;
+  
+  /* 功能色 */
+  --td-success-color: #52c41a;
+  --td-success-color-hover: #389e0d;
+  --td-success-color-light: #f6ffed;
+  --td-warning-color: #faad14;
+  --td-warning-color-hover: #d48806;
+  --td-warning-color-light: #fffbe6;
+  --td-error-color: #ff4d4f;
+  --td-error-color-hover: #cf1322;
+  --td-error-color-light: #fff2f0;
+  
+  /* 圆角 */
+  --td-radius-small: 3rpx;
+  --td-radius-default: 6rpx;
+  --td-radius-medium: 9rpx;
+  --td-radius-large: 12rpx;
+  --td-radius-extraLarge: 16rpx;
+  --td-radius-round: 999rpx;
+  --td-radius-circle: 50%;
+  
+  /* 间距 */
+  --td-size-1: 4rpx;
+  --td-size-2: 8rpx;
+  --td-size-3: 12rpx;
+  --td-size-4: 16rpx;
+  --td-size-5: 20rpx;
+  --td-size-6: 24rpx;
+  --td-size-8: 32rpx;
+  --td-size-10: 40rpx;
+  --td-size-12: 48rpx;
+  --td-size-16: 64rpx;
+  --td-size-20: 80rpx;
+  --td-size-24: 96rpx;
+  
+  /* 字体大小 */
+  --td-font-size-xs: 22rpx;
+  --td-font-size-small: 24rpx;
+  --td-font-size-body: 28rpx;
+  --td-font-size-medium: 32rpx;
+  --td-font-size-large: 36rpx;
+  --td-font-size-xl: 44rpx;
+  --td-font-size-xxl: 56rpx;
+  --td-font-size-display: 72rpx;
+  
+  /* 字体 */
+  --td-font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  --td-font-family-medium: 500;
+  --td-font-weight-normal: 400;
+  --td-font-weight-medium: 500;
+  --td-font-weight-bold: 700;
+  
+  /* 阴影 */
+  --td-shadow-1: 0 2rpx 12rpx 0 rgba(0, 0, 0, 0.05);
+  --td-shadow-2: 0 4rpx 16rpx 0 rgba(0, 0, 0, 0.08);
+  --td-shadow-3: 0 8rpx 24rpx 0 rgba(0, 0, 0, 0.12);
+  
+  /* 层级 */
+  --td-z-index-normal: 1;
+  --td-z-index-tooltip: 1050;
+  --td-z-index-popper: 1060;
+  --td-z-index-dialog: 1100;
+}
+
+/* 通用样式 */
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  box-sizing: border-box;
+  min-height: 100vh;
+  padding: 32rpx;
+  background-color: var(--td-bg-color-page);
+}
+
+.page-title {
+  font-size: var(--td-font-size-xl);
+  font-weight: var(--td-font-weight-bold);
+  color: var(--td-text-color-primary);
+  margin-bottom: var(--td-size-6);
+}
+
+.flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.flex-between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.flex-column {
+  display: flex;
+  flex-direction: column;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.ellipsis {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}

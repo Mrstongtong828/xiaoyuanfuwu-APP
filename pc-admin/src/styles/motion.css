@@ -1,0 +1,346 @@
+/**
+ * TDesign Motion 动效系统
+ * 基于 TDesign 官方动效规范：https://tdesign.tencent.com/design/motion
+ *
+ * 核心原则：理解、聚焦、共情
+ * 运动模式：轴运动、容器转换、淡入淡出
+ */
+
+:root {
+  /* ===== 运动时长 Token（桌面端）===== */
+  /* 微观变换和淡入淡出变化 */
+  --td-duration-base: 200ms;
+  /* 折叠面板、弹出框、消息 */
+  --td-duration-moderate: 240ms;
+  /* 抽屉、消息通知、全局提示 */
+  --td-duration-slow: 280ms;
+
+  /* ===== 缓动曲线 Token ===== */
+  /* 元素在画面内运动（标准缓动） */
+  --td-easing-standard: cubic-bezier(0.38, 0, 0.24, 1);
+  /* 元素入画（缓出） */
+  --td-easing-ease-out: cubic-bezier(0, 0, 0.15, 1);
+  /* 元素出画（缓入） */
+  --td-easing-ease-in: cubic-bezier(0.82, 0, 1, 0.9);
+  /* 与其他运动同时进行的渐变（线性） */
+  --td-easing-linear: linear;
+
+  /* ===== 品牌特征：斜 8 度 ===== */
+  --td-brand-rotation: 8deg;
+}
+
+/* ========================================
+ * 运动模式 1：淡入淡出
+ * 前后无逻辑递进性，关联性不大时使用
+ * ======================================== */
+
+/* 淡入 */
+@keyframes td-fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* 淡出 */
+@keyframes td-fade-out {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+/* 淡入上移（常用于页面入场） */
+@keyframes td-fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 淡入下移 */
+@keyframes td-fade-in-down {
+  from {
+    opacity: 0;
+    transform: translateY(-16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ========================================
+ * 运动模式 2：轴运动
+ * 表现具有空间关系元素的过渡
+ * ======================================== */
+
+/* X 轴运动（横向 Tab 切换） */
+@keyframes td-slide-x {
+  from {
+    opacity: 0;
+    transform: translateX(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Y 轴运动（纵向切换） */
+@keyframes td-slide-y {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Z 轴运动（弹窗、对话框） */
+@keyframes td-slide-z {
+  from {
+    opacity: 0;
+    transform: scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* ========================================
+ * 运动模式 3：容器转换
+ * 表现具有共用容器时的过渡
+ * ======================================== */
+
+@keyframes td-container-expand {
+  from {
+    opacity: 0;
+    transform: scale(0.9) translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+/* ========================================
+ * 品牌动效：斜 8 度点击反馈
+ * ======================================== */
+
+@keyframes td-brand-click {
+  0% {
+    transform: rotate(0deg) scale(1);
+  }
+  50% {
+    transform: rotate(var(--td-brand-rotation)) scale(0.95);
+  }
+  100% {
+    transform: rotate(0deg) scale(1);
+  }
+}
+
+/* ========================================
+ * 组件级动画
+ * ======================================== */
+
+/* 卡片入场动画（带 stagger 延迟） */
+@keyframes td-card-enter {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* 列表项入场动画 */
+@keyframes td-list-enter {
+  from {
+    opacity: 0;
+    transform: translateX(-12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* 数字增长动画 */
+@keyframes td-count-up {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 脉冲提示（用于通知/徽章） */
+@keyframes td-pulse {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.05);
+    opacity: 0.8;
+  }
+}
+
+/* ========================================
+ * 动画工具类
+ * ======================================== */
+
+/* 淡入动画 */
+.td-fade-in {
+  animation: td-fade-in var(--td-duration-base) var(--td-easing-ease-out) both;
+}
+
+/* 淡入上移动画（页面入场首选） */
+.td-fade-in-up {
+  animation: td-fade-in-up var(--td-duration-moderate) var(--td-easing-ease-out)
+    both;
+}
+
+/* Z 轴运动（弹窗入场） */
+.td-slide-z {
+  animation: td-slide-z var(--td-duration-moderate) var(--td-easing-ease-out)
+    both;
+}
+
+/* 容器展开 */
+.td-container-expand {
+  animation: td-container-expand var(--td-duration-slow)
+    var(--td-easing-standard) both;
+}
+
+/* 卡片入场（带 stagger 延迟） */
+.td-card-enter {
+  animation: td-card-enter var(--td-duration-moderate)
+    var(--td-easing-ease-out) both;
+}
+
+/* 列表项入场（带 stagger 延迟） */
+.td-list-enter {
+  animation: td-list-enter var(--td-duration-base) var(--td-easing-ease-out)
+    both;
+}
+
+/* Stagger 延迟工具类 */
+.td-stagger-1 {
+  animation-delay: 60ms;
+}
+.td-stagger-2 {
+  animation-delay: 120ms;
+}
+.td-stagger-3 {
+  animation-delay: 180ms;
+}
+.td-stagger-4 {
+  animation-delay: 240ms;
+}
+.td-stagger-5 {
+  animation-delay: 300ms;
+}
+.td-stagger-6 {
+  animation-delay: 360ms;
+}
+
+/* ========================================
+ * Vue Transition 组件动画
+ * ======================================== */
+
+/* 页面切换过渡（容器转换模式） */
+.page-transition-enter-active {
+  transition: opacity var(--td-duration-base) var(--td-easing-ease-out),
+    transform var(--td-duration-moderate) var(--td-easing-ease-out);
+}
+
+.page-transition-leave-active {
+  transition: opacity var(--td-duration-base) var(--td-easing-ease-in),
+    transform var(--td-duration-base) var(--td-easing-ease-in);
+}
+
+.page-transition-enter-from {
+  opacity: 0;
+  transform: translateY(12px);
+}
+
+.page-transition-leave-to {
+  opacity: 0;
+  transform: translateY(-8px);
+}
+
+/* 布局切换过渡（淡入淡出模式） */
+.layout-fade-enter-active {
+  transition: opacity var(--td-duration-base) var(--td-easing-ease-out);
+}
+
+.layout-fade-leave-active {
+  transition: opacity var(--td-duration-base) var(--td-easing-ease-in);
+}
+
+.layout-fade-enter-from,
+.layout-fade-leave-to {
+  opacity: 0;
+}
+
+/* ========================================
+ * 微交互增强
+ * ======================================== */
+
+/* 按钮微交互 */
+.td-interactive {
+  transition: transform var(--td-duration-base) var(--td-easing-standard),
+    box-shadow var(--td-duration-base) var(--td-easing-standard);
+}
+
+.td-interactive:hover {
+  transform: translateY(-1px);
+}
+
+.td-interactive:active {
+  transform: translateY(0) scale(0.98);
+}
+
+/* 可点击卡片悬浮效果 */
+.td-hoverable {
+  transition: transform var(--td-duration-base) var(--td-easing-standard),
+    box-shadow var(--td-duration-moderate) var(--td-easing-standard);
+}
+
+.td-hoverable:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+}
+
+/* ========================================
+ * 减少动画偏好（无障碍）
+ * ======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

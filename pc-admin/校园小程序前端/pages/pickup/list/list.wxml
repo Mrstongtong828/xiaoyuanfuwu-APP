@@ -1,0 +1,106 @@
+<view class="page" style="--status-bar-height: {{statusBarHeight}}px;">
+  <view class="hero">
+    <image class="hero-background" src="/assets/pickup-hero-bg.png" mode="aspectFill" />
+    <view class="hero-overlay"></view>
+    <view class="hero-copy">
+      <text class="hero-title">取件码查询</text>
+      <text class="hero-subtitle">输入运单号后4位</text>
+      <text class="hero-subtitle">快速查询取件码</text>
+    </view>
+    <view class="security-callout">
+      <image class="ui-icon security-icon" src="/assets/pickup-icons/secured-filled.png" mode="aspectFit" />
+      <text>数据仅用于取件码查询，保护个人信息安全</text>
+    </view>
+  </view>
+
+  <view class="content">
+    <view class="query-panel">
+      <view class="mode-switch" aria-label="选择查询方式">
+        <view class="mode-item {{queryMode === 'suffix' ? 'mode-item--active' : ''}}" data-mode="suffix" bindtap="onSwitchMode">运单号后4位</view>
+        <view class="mode-item {{queryMode === 'mailNo' ? 'mode-item--active' : ''}}" data-mode="mailNo" bindtap="onSwitchMode">完整运单号</view>
+      </view>
+      <text class="query-label">{{queryMode === 'suffix' ? '请输入运单号后4位' : '请输入完整运单号'}}</text>
+      <view class="input-wrap {{inputFocused ? 'input-wrap--focused' : ''}}">
+        <image class="ui-icon input-icon" src="{{queryMode === 'suffix' ? '/assets/pickup-icons/mobile.png' : '/assets/home-icons/feature-package.png'}}" mode="aspectFit" />
+        <input
+          class="input-field"
+          type="{{queryMode === 'suffix' ? 'number' : 'text'}}"
+          maxlength="{{queryMode === 'suffix' ? 4 : 40}}"
+          confirm-type="search"
+          placeholder="{{queryMode === 'suffix' ? '请输入运单号后4位' : '请输入完整运单号，如 SF1234567890'}}"
+          placeholder-class="input-placeholder"
+          value="{{queryMode === 'suffix' ? phoneSuffix : mailNo}}"
+          bindinput="onInput"
+          bindfocus="onInputFocus"
+          bindblur="onInputBlur"
+          bindconfirm="onQuery"
+        />
+        <text wx:if="{{queryMode === 'suffix'}}" class="input-counter">{{phoneSuffix.length}}/4</text>
+      </view>
+
+      <button
+        class="query-button {{loading ? 'query-button--loading' : ''}}"
+        hover-class="query-button--pressed"
+        loading="{{loading}}"
+        disabled="{{loading}}"
+        bindtap="onQuery"
+        aria-label="查询取件码"
+      >
+        <image wx:if="{{!loading}}" class="ui-icon query-icon" src="/assets/pickup-icons/search.png" mode="aspectFit" />
+        <text>{{loading ? '查询中' : '查询取件码'}}</text>
+      </button>
+    </view>
+
+    <view class="tips-panel">
+      <view class="tips-title">
+        <image class="ui-icon tips-icon" src="/assets/pickup-icons/lightbulb-circle.png" mode="aspectFit" />
+        <text>查询小贴士</text>
+      </view>
+      <block wx:if="{{queryMode === 'suffix'}}">
+        <text class="tips-line">1. 请输入运单号后4位进行查询</text>
+        <text class="tips-line">2. 尾号相同可能对应多件包裹，请核对货架号与取件码后再取件</text>
+        <text class="tips-line">3. 查询结果仅在本设备显示，关闭或清空后将无法恢复</text>
+      </block>
+      <block wx:else>
+        <text class="tips-line">1. 请输入完整运单号（如 SF1234567890）</text>
+        <text class="tips-line">2. 运单号全局唯一，查询结果不会出现重号</text>
+        <text class="tips-line">3. 查询结果仅在本设备显示，关闭或清空后将无法恢复</text>
+      </block>
+
+      <view class="notify-entry" wx:if="{{cleanNotifyVisible}}" bindtap="onEnableNotify" hover-class="notify-entry--pressed" aria-label="开启清理通知">
+        <view class="notify-entry__dot"></view>
+        <view class="notify-entry__copy">
+          <text class="notify-entry__label">{{cleanNotifyEnabled ? '清理通知已开启' : '开启清理通知'}}</text>
+          <text class="notify-entry__desc">{{cleanNotifyEnabled ? '已授权一次服务通知，用完后需再次开启' : '清理任务完成时会通过服务通知提醒（管理员/运维）'}}</text>
+        </view>
+        <text class="notify-entry__arrow">›</text>
+      </view>
+    </view>
+
+    <view class="help-card" bindtap="onHelp">
+      <image class="help-image" src="/assets/pickup-hero-bg.png" mode="aspectFill" />
+      <view class="help-copy">
+        <text class="help-title">不知道运单号？</text>
+        <text class="help-desc">联系快递员或服务台协助查询</text>
+      </view>
+      <text class="help-arrow">›</text>
+    </view>
+  </view>
+
+  <view class="tabbar">
+    <view class="tabbar-item tabbar-item--active" bindtap="onTab" data-tab="query">
+      <image class="tabbar-icon" src="/assets/pickup-icons/data-search.png" mode="aspectFit" />
+      <text>查询</text>
+    </view>
+    <view class="tabbar-item" bindtap="onTab" data-tab="records">
+      <image class="tabbar-icon" src="/assets/pickup-icons/lightbulb-circle.png" mode="aspectFit" />
+      <text>记录</text>
+    </view>
+    <view class="tabbar-item" bindtap="onTab" data-tab="mine">
+      <image class="tabbar-icon" src="/assets/pickup-icons/secured.png" mode="aspectFit" />
+      <text>我的</text>
+    </view>
+  </view>
+</view>
+
+

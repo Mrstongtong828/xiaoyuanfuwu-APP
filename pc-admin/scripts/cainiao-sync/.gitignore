@@ -1,0 +1,12 @@
+config.json
+.env
+.profile/
+profiles/
+downloads/
+*.dump.html
+*.dump.png
+.payload.json
+sync.log
+settings.json
+run-state.json
+sync-run.lock

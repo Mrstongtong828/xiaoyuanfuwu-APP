@@ -1,0 +1,106 @@
+<view class="page" style="--status-bar-height: {{statusBarHeight}}px;">
+  <!-- 顶部导航 -->
+  <view class="topbar">
+    <text class="topbar-title">我的</text>
+    <view class="topbar-space"></view>
+  </view>
+
+  <!-- 用户信息卡片 -->
+  <view class="profile-card" hover-class="profile-card--pressed" bindtap="onTapProfile" aria-label="{{loggedIn ? '编辑个人资料' : '登录'}}">
+    <view class="profile-left">
+      <image wx:if="{{user.avatarUrl}}" class="avatar" src="{{user.avatarUrl}}" mode="aspectFill" />
+      <view wx:else class="avatar avatar--fallback">
+        <text>{{user.avatarText || '微'}}</text>
+      </view>
+      <view class="profile-copy">
+        <text class="profile-name ellipsis">{{user ? user.nickName : '点击登录'}}</text>
+        <text class="profile-sub">{{profileSub}}</text>
+      </view>
+    </view>
+    <view class="profile-edit">
+      <text>{{loggedIn ? '编辑资料' : '登录'}}</text>
+      <image wx:if="{{loggedIn}}" class="profile-arrow" src="/assets/home-icons/arrow-white.png" mode="aspectFit" />
+    </view>
+  </view>
+
+  <!-- 我的服务 -->
+  <view class="section">
+    <text class="section-title">我的服务</text>
+    <view class="service-grid">
+      <view class="service-item" hover-class="service-item--pressed" bindtap="onServiceTap" data-key="records">
+        <image class="service-icon" src="/assets/home-icons/feature-query.png" mode="aspectFit" />
+        <text class="service-name">查询记录</text>
+        <text wx:if="{{recordCount}}" class="service-badge">{{recordCount}}条</text>
+      </view>
+      <view class="service-item" hover-class="service-item--pressed" bindtap="onServiceTap" data-key="favorites">
+        <image class="service-icon" src="/assets/pickup-icons/lock-on-filled.png" mode="aspectFit" />
+        <text class="service-name">我的收藏</text>
+        <text class="service-badge">待取/已取</text>
+      </view>
+    </view>
+  </view>
+
+  <!-- 通用设置 -->
+  <view class="section">
+    <text class="section-title">通用</text>
+    <view class="menu-card">
+      <view class="menu-row" hover-class="menu-row--pressed" bindtap="onMembership">
+        <view class="menu-icon vip-icon"><text>VIP</text></view>
+        <text class="menu-label">会员中心</text>
+        <text class="menu-tag">免费查询/开通</text>
+        <image class="menu-arrow" src="/assets/home-icons/arrow-gray.png" mode="aspectFit" />
+      </view>
+      <view class="menu-row" hover-class="menu-row--pressed" bindtap="onNotice">
+        <image class="menu-icon" src="/assets/home-icons/notice.png" mode="aspectFit" />
+        <text class="menu-label">消息通知</text>
+        <text class="menu-tag">即将开放</text>
+        <image class="menu-arrow" src="/assets/home-icons/arrow-gray.png" mode="aspectFit" />
+      </view>
+      <view class="menu-row" hover-class="menu-row--pressed" bindtap="onGuide">
+        <view class="menu-icon guide-icon"><text>引</text></view>
+        <text class="menu-label">新手引导</text>
+        <text class="menu-tag">隐私号/标准地址</text>
+        <image class="menu-arrow" src="/assets/home-icons/arrow-gray.png" mode="aspectFit" />
+      </view>
+
+      <view class="menu-row" hover-class="menu-row--pressed" bindtap="onHelp">
+        <image class="menu-icon" src="/assets/pickup-icons/lightbulb-circle.png" mode="aspectFit" />
+        <text class="menu-label">帮助与反馈</text>
+        <image class="menu-arrow" src="/assets/home-icons/arrow-gray.png" mode="aspectFit" />
+      </view>
+      <view class="menu-row" hover-class="menu-row--pressed" bindtap="onPrivacy">
+        <image class="menu-icon" src="/assets/pickup-icons/secured.png" mode="aspectFit" />
+        <text class="menu-label">用户服务声明</text>
+        <image class="menu-arrow" src="/assets/home-icons/arrow-gray.png" mode="aspectFit" />
+      </view>
+      <view class="menu-row" hover-class="menu-row--pressed" bindtap="onAbout">
+        <image class="menu-icon" src="/assets/pickup-icons/info-circle-filled.png" mode="aspectFit" />
+        <text class="menu-label">关于我们</text>
+        <text class="menu-value">v{{version}}</text>
+        <image class="menu-arrow" src="/assets/home-icons/arrow-gray.png" mode="aspectFit" />
+      </view>
+      <view class="menu-row menu-row--danger" hover-class="menu-row--pressed" bindtap="onClearRecords">
+        <image class="menu-icon" src="/assets/pickup-icons/delete.png" mode="aspectFit" />
+        <text class="menu-label">清除本机查询记录</text>
+        <text class="menu-value">{{recordCount}} 条</text>
+        <image class="menu-arrow" src="/assets/home-icons/arrow-gray.png" mode="aspectFit" />
+      </view>
+    </view>
+  </view>
+
+  <!-- 底部导航 -->
+  <view class="tabbar">
+    <view class="tabbar-item" bindtap="onQueryTab">
+      <image class="tabbar-icon" src="/assets/pickup-icons/data-search.png" mode="aspectFit" />
+      <text>查询</text>
+    </view>
+    <view class="tabbar-item" bindtap="onRecordsTab">
+      <image class="tabbar-icon" src="/assets/pickup-icons/lightbulb-circle.png" mode="aspectFit" />
+      <text>记录</text>
+    </view>
+    <view class="tabbar-item tabbar-item--active">
+      <image class="tabbar-icon" src="/assets/pickup-icons/secured-filled.png" mode="aspectFit" />
+      <text>我的</text>
+    </view>
+  </view>
+</view>

@@ -1,0 +1,204 @@
+.page {
+  min-height: 100vh;
+  background: #F8FAFE;
+  padding-top: var(--status-bar-height, 20px);
+  padding-bottom: 120rpx;
+  box-sizing: border-box;
+}
+.topbar {
+  display: flex;
+  align-items: center;
+  height: 88rpx;
+  padding: 0 24rpx;
+  background: #fff;
+}
+.back-button {
+  width: 64rpx;
+  height: 64rpx;
+  display: flex;
+  align-items: center;
+}
+.back-icon {
+  font-size: 44rpx;
+  color: #333;
+  line-height: 1;
+}
+.topbar-title {
+  flex: 1;
+  text-align: center;
+  font-size: 32rpx;
+  font-weight: 600;
+  color: #1f2329;
+}
+.topbar-space {
+  width: 64rpx;
+}
+.tip-banner {
+  margin: 20rpx 24rpx;
+  padding: 18rpx 24rpx;
+  background: #FFF7E6;
+  border-radius: 12rpx;
+  font-size: 24rpx;
+  color: #8a6d3b;
+  line-height: 1.5;
+}
+.tabs {
+  display: flex;
+  margin: 0 24rpx 16rpx;
+  background: #fff;
+  border-radius: 14rpx;
+  padding: 8rpx;
+}
+.tab {
+  flex: 1;
+  text-align: center;
+  padding: 18rpx 0;
+  font-size: 28rpx;
+  color: #666;
+  border-radius: 10rpx;
+}
+.tab--active {
+  background: #1677ff;
+  color: #fff;
+  font-weight: 600;
+}
+.list {
+  padding: 0 24rpx;
+}
+.empty {
+  margin-top: 120rpx;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #999;
+  font-size: 28rpx;
+  gap: 12rpx;
+}
+.empty-sub {
+  font-size: 24rpx;
+  color: #bbb;
+}
+.card {
+  background: #fff;
+  border-radius: 16rpx;
+  padding: 24rpx;
+  margin-bottom: 20rpx;
+  box-shadow: 0 2rpx 12rpx rgba(0, 0, 0, 0.04);
+}
+.card--picked {
+  opacity: 0.72;
+}
+.card-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16rpx;
+}
+.company {
+  font-size: 30rpx;
+  font-weight: 600;
+  color: #1f2329;
+}
+.station {
+  font-size: 22rpx;
+  color: #999;
+}
+.picked-tag {
+  font-size: 22rpx;
+  color: #67c23a;
+  background: #f0f9eb;
+  padding: 4rpx 14rpx;
+  border-radius: 8rpx;
+}
+.card-row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 14rpx;
+  flex-wrap: nowrap;
+}
+
+.card-row t-button {
+  flex-shrink: 0;
+}
+.label {
+  width: 140rpx;
+  font-size: 26rpx;
+  color: #999;
+}
+.value {
+  font-size: 26rpx;
+  color: #333;
+}
+.code {
+  flex: 1;
+  min-width: 0;
+  font-family: 'Consolas', monospace;
+  font-size: 36rpx;
+  font-weight: 700;
+  color: #ea580c;
+  letter-spacing: 2rpx;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.code--dim {
+  color: #aaa;
+}
+.card-actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 8rpx;
+}
+.tabbar {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 100rpx;
+  background: #fff;
+  display: flex;
+  border-top: 1rpx solid #f0f0f0;
+  padding-bottom: env(safe-area-inset-bottom);
+}
+.tabbar-item {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: 22rpx;
+  color: #888;
+}
+.tabbar-icon {
+  width: 44rpx;
+  height: 44rpx;
+  margin-bottom: 4rpx;
+}
+.custom-toast {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: rgba(0, 0, 0, 0.75);
+  color: #fff;
+  border-radius: 12rpx;
+  padding: 24rpx 40rpx;
+  display: flex;
+  align-items: center;
+  gap: 12rpx;
+  z-index: 999;
+}
+.custom-toast__icon {
+  width: 36rpx;
+  height: 36rpx;
+  border-radius: 50%;
+  background: #67c23a;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24rpx;
+}
+.custom-toast__text {
+  font-size: 26rpx;
+}

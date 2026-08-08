@@ -1,0 +1,85 @@
+<view class="page" style="--status-bar-height: {{statusBarHeight}}px;">
+  <!-- 顶部导航 -->
+  <view class="topbar">
+    <view class="back-button" bindtap="onBack" aria-label="返回">
+      <text class="back-icon">‹</text>
+    </view>
+    <text class="topbar-title">新手引导</text>
+    <view class="topbar-space"></view>
+  </view>
+
+  <!-- 隐私号教程 -->
+  <view class="section">
+    <view class="section-head">
+      <text class="section-title">① 关闭隐私号（号码保护）</text>
+      <text class="section-badge">必看</text>
+    </view>
+    <view class="tip-banner">
+      <text>{{guide.intro}}</text>
+    </view>
+
+    <video
+      wx:if="{{guide.videoUrl}}"
+      class="guide-video"
+      src="{{guide.videoUrl}}"
+      controls
+      object-fit="contain"
+    ></video>
+
+    <view class="platform-card" wx:for="{{guide.platforms}}" wx:key="name">
+      <view class="platform-head">
+        <view class="platform-icon"><text>{{index + 1}}</text></view>
+        <text class="platform-name">{{item.name}}</text>
+      </view>
+      <view class="platform-steps">
+        <view class="step" wx:for="{{item.steps}}" wx:for-item="step" wx:for-index="stepIndex" wx:key="*this">
+          <text class="step-no">{{stepIndex + 1}}</text>
+          <text class="step-text">{{step}}</text>
+        </view>
+      </view>
+    </view>
+  </view>
+
+  <!-- 标准地址生成器 -->
+  <view class="section">
+    <view class="section-head">
+      <text class="section-title">② 生成标准收货地址</text>
+      <text class="section-badge">一键复制</text>
+    </view>
+    <view class="addr-card">
+      <view class="addr-row">
+        <text class="addr-label">楼栋</text>
+        <input
+          class="addr-input"
+          value="{{building}}"
+          maxlength="20"
+          placeholder="如：北四"
+          placeholder-class="addr-placeholder"
+          bindinput="onBuildingInput"
+        />
+      </view>
+      <view class="addr-row">
+        <text class="addr-label">房间</text>
+        <input
+          class="addr-input"
+          value="{{room}}"
+          maxlength="20"
+          placeholder="如：31X"
+          placeholder-class="addr-placeholder"
+          bindinput="onRoomInput"
+        />
+      </view>
+      <view class="addr-preview">
+        <text class="addr-preview-label">标准地址</text>
+        <text class="addr-preview-value">{{standardAddress || '未生成'}}</text>
+      </view>
+      <view class="addr-actions">
+        <button class="btn btn--ghost" bindtap="onGenerate">生成地址</button>
+        <button class="btn btn--primary" bindtap="onCopy">一键复制</button>
+      </view>
+      <text class="addr-tip">复制后请到淘宝 / 拼多多 / 抖音把该地址设为默认收货地址，包裹才能与您的身份匹配。</text>
+    </view>
+  </view>
+
+  <button class="start-btn" loading="{{loading}}" bindtap="onStart">我已了解，开始查询</button>
+</view>

@@ -1,0 +1,151 @@
+page {
+  background: #0e2a5c;
+}
+
+.splash {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  box-sizing: border-box;
+  align-items: center;
+  justify-content: center;
+  padding: 60rpx 48rpx 140rpx;
+  overflow: hidden;
+  background: linear-gradient(165deg, #123a75 0%, #1769ff 52%, #0e2a5c 100%);
+  color: #ffffff;
+}
+
+/* 背景装饰光斑（纯 CSS 圆，不使用 filter/radial-gradient 以保证兼容） */
+.splash-orb {
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.splash-orb--one {
+  width: 420rpx;
+  height: 420rpx;
+  top: -120rpx;
+  right: -140rpx;
+  opacity: 0.55;
+  animation: orbFloat 5s ease-in-out infinite;
+}
+
+.splash-orb--two {
+  width: 300rpx;
+  height: 300rpx;
+  bottom: 80rpx;
+  left: -120rpx;
+  opacity: 0.4;
+  animation: orbFloat 6.5s ease-in-out infinite reverse;
+}
+
+.splash-orb--three {
+  width: 180rpx;
+  height: 180rpx;
+  top: 38%;
+  left: 10%;
+  opacity: 0.3;
+  animation: orbFloat 4.5s ease-in-out infinite;
+}
+
+@keyframes orbFloat {
+  0%, 100% { transform: translateY(0) scale(1); }
+  50% { transform: translateY(-28rpx) scale(1.06); }
+}
+
+.splash-main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.logo-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 176rpx;
+  height: 176rpx;
+  border-radius: 44rpx;
+  background: rgba(255, 255, 255, 0.14);
+  border: 2rpx solid rgba(255, 255, 255, 0.35);
+  box-shadow: 0 24rpx 60rpx rgba(6, 26, 66, 0.35);
+  animation: logoIn 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.logo-icon {
+  width: 108rpx;
+  height: 108rpx;
+}
+
+.app-name {
+  margin-top: 34rpx;
+  font-size: 46rpx;
+  font-weight: 700;
+  letter-spacing: 4rpx;
+  animation: fadeUp 0.6s ease-out 0.18s both;
+}
+
+.app-slogan {
+  margin-top: 14rpx;
+  font-size: 26rpx;
+  letter-spacing: 6rpx;
+  opacity: 0.92;
+  animation: fadeUp 0.6s ease-out 0.34s both;
+}
+
+.splash-footer {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: calc(80rpx + env(safe-area-inset-bottom));
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  animation: fadeIn 0.8s ease-out 0.7s both;
+}
+
+.loading-dots {
+  display: flex;
+  align-items: center;
+}
+
+.dot {
+  width: 12rpx;
+  height: 12rpx;
+  margin: 0 10rpx;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.9);
+  animation: dotBounce 1.2s ease-in-out infinite;
+}
+
+.dot:nth-child(2) { animation-delay: 0.18s; }
+.dot:nth-child(3) { animation-delay: 0.36s; }
+
+.loading-text {
+  margin-top: 18rpx;
+  font-size: 24rpx;
+  letter-spacing: 2rpx;
+  color: rgba(255, 255, 255, 0.78);
+}
+
+@keyframes logoIn {
+  from { opacity: 0; transform: scale(0.6) translateY(20rpx); }
+  to { opacity: 1; transform: scale(1) translateY(0); }
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(26rpx); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes dotBounce {
+  0%, 60%, 100% { transform: translateY(0); opacity: 0.5; }
+  30% { transform: translateY(-14rpx); opacity: 1; }
+}

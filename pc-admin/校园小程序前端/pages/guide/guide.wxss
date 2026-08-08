@@ -1,0 +1,275 @@
+page {
+  background: #f8fafe;
+}
+
+.page {
+  min-height: 100vh;
+  box-sizing: border-box;
+  padding: calc(var(--status-bar-height) + 16rpx) 34rpx calc(60rpx + env(safe-area-inset-bottom));
+  background: #f8fafe;
+  color: #14213d;
+}
+
+button::after {
+  border: 0;
+}
+
+/* 顶部导航 */
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 74rpx;
+  margin-bottom: 24rpx;
+}
+
+.back-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 74rpx;
+  height: 74rpx;
+  border-radius: 50%;
+  background: #ffffff;
+  box-shadow: 0 6rpx 18rpx rgba(30, 56, 92, 0.08);
+}
+
+.back-icon {
+  font-size: 44rpx;
+  line-height: 44rpx;
+  color: #20304b;
+  transform: translateY(-2rpx);
+}
+
+.topbar-title {
+  font-size: 34rpx;
+  font-weight: 700;
+  line-height: 48rpx;
+  color: #101828;
+}
+
+.topbar-space {
+  width: 74rpx;
+}
+
+/* 区块 */
+.section {
+  margin-top: 30rpx;
+}
+
+.section-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16rpx;
+  padding: 0 6rpx;
+}
+
+.section-title {
+  font-size: 30rpx;
+  font-weight: 700;
+  line-height: 42rpx;
+  color: #101828;
+}
+
+.section-badge {
+  padding: 4rpx 14rpx;
+  border-radius: 8rpx;
+  background: #fff1e0;
+  font-size: 20rpx;
+  line-height: 28rpx;
+  color: #b45309;
+}
+
+.tip-banner {
+  padding: 22rpx 24rpx;
+  border-radius: 16rpx;
+  background: #fff7e6;
+  font-size: 24rpx;
+  line-height: 38rpx;
+  color: #9a6b00;
+}
+
+.guide-video {
+  width: 100%;
+  height: 360rpx;
+  margin-top: 20rpx;
+  border-radius: 16rpx;
+  background: #000;
+}
+
+/* 平台卡片 */
+.platform-card {
+  margin-top: 20rpx;
+  padding: 26rpx 28rpx;
+  border-radius: 20rpx;
+  background: #ffffff;
+  box-shadow: 0 10rpx 30rpx rgba(30, 56, 92, 0.06);
+}
+
+.platform-head {
+  display: flex;
+  align-items: center;
+}
+
+.platform-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44rpx;
+  height: 44rpx;
+  margin-right: 14rpx;
+  border-radius: 12rpx;
+  background: linear-gradient(135deg, #1769ff 0%, #4f90ff 100%);
+  font-size: 22rpx;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.platform-name {
+  font-size: 28rpx;
+  font-weight: 600;
+  line-height: 40rpx;
+  color: #20304b;
+}
+
+.platform-steps {
+  margin-top: 18rpx;
+  padding-top: 16rpx;
+  border-top: 2rpx solid #f2f5fa;
+}
+
+.step {
+  display: flex;
+  align-items: flex-start;
+  margin-top: 14rpx;
+}
+
+.step:first-child {
+  margin-top: 0;
+}
+
+.step-no {
+  flex-shrink: 0;
+  width: 32rpx;
+  height: 32rpx;
+  margin-right: 12rpx;
+  border-radius: 50%;
+  background: #eef2f9;
+  font-size: 18rpx;
+  line-height: 32rpx;
+  text-align: center;
+  color: #5b6b84;
+}
+
+.step-text {
+  flex: 1;
+  font-size: 24rpx;
+  line-height: 36rpx;
+  color: #20304b;
+}
+
+/* 地址生成器 */
+.addr-card {
+  padding: 28rpx;
+  border-radius: 20rpx;
+  background: #ffffff;
+  box-shadow: 0 10rpx 30rpx rgba(30, 56, 92, 0.06);
+}
+
+.addr-row {
+  display: flex;
+  align-items: center;
+  min-height: 84rpx;
+  border-bottom: 2rpx solid #f2f5fa;
+}
+
+.addr-label {
+  flex-shrink: 0;
+  width: 130rpx;
+  font-size: 26rpx;
+  line-height: 38rpx;
+  color: #20304b;
+}
+
+.addr-input {
+  flex: 1;
+  min-width: 0;
+  height: 84rpx;
+  font-size: 26rpx;
+  color: #101828;
+}
+
+.addr-placeholder {
+  color: #a5b1c4;
+}
+
+.addr-preview {
+  margin-top: 20rpx;
+  padding: 18rpx 20rpx;
+  border-radius: 12rpx;
+  background: #f0f6ff;
+}
+
+.addr-preview-label {
+  display: block;
+  font-size: 20rpx;
+  line-height: 28rpx;
+  color: #5b6b84;
+}
+
+.addr-preview-value {
+  display: block;
+  margin-top: 6rpx;
+  font-size: 28rpx;
+  font-weight: 600;
+  line-height: 40rpx;
+  color: #1769ff;
+  word-break: break-all;
+}
+
+.addr-actions {
+  display: flex;
+  gap: 20rpx;
+  margin-top: 22rpx;
+}
+
+.btn {
+  flex: 1;
+  height: 80rpx;
+  border-radius: 14rpx;
+  font-size: 26rpx;
+  font-weight: 600;
+  line-height: 80rpx;
+}
+
+.btn--ghost {
+  background: #f0f4fb;
+  color: #5b6b84;
+}
+
+.btn--primary {
+  background: linear-gradient(135deg, #1769ff 0%, #4f90ff 100%);
+  color: #ffffff;
+}
+
+.addr-tip {
+  display: block;
+  margin-top: 18rpx;
+  font-size: 21rpx;
+  line-height: 32rpx;
+  color: #8190a8;
+}
+
+/* 开始按钮 */
+.start-btn {
+  height: 92rpx;
+  margin-top: 40rpx;
+  border-radius: 16rpx;
+  background: linear-gradient(135deg, #1769ff 0%, #4f90ff 100%);
+  font-size: 30rpx;
+  font-weight: 600;
+  line-height: 92rpx;
+  color: #ffffff;
+  box-shadow: 0 10rpx 26rpx rgba(23, 105, 255, 0.28);
+}

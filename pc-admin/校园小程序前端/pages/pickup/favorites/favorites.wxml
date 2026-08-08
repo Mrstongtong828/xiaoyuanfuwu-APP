@@ -1,0 +1,94 @@
+<view class="page" style="--status-bar-height: {{statusBarHeight}}px;">
+  <view class="topbar">
+    <view class="back-button" bindtap="onBack" aria-label="返回">
+      <text class="back-icon">‹</text>
+    </view>
+    <text class="topbar-title">我的收藏</text>
+    <view class="topbar-space"></view>
+  </view>
+
+  <view class="tip-banner">
+    <text>收藏的包裹仅自己可见；取件后点“已取”即移入已取区，记录保留 30 天</text>
+  </view>
+
+  <view class="tabs">
+    <view class="tab {{activeTab === 'pending' ? 'tab--active' : ''}}" data-tab="pending" bindtap="onSwitchTab">
+      <text>待取 {{pendingList.length}}</text>
+    </view>
+    <view class="tab {{activeTab === 'picked' ? 'tab--active' : ''}}" data-tab="picked" bindtap="onSwitchTab">
+      <text>已取 {{pickedList.length}}</text>
+    </view>
+  </view>
+
+  <view class="list" wx:if="{{activeTab === 'pending'}}">
+    <view class="empty" wx:if="{{!loading && pendingList.length === 0}}">
+      <text>暂无待取包裹</text>
+      <text class="empty-sub">查询结果页点“收藏”即可加入</text>
+    </view>
+    <view class="card" wx:for="{{pendingList}}" wx:key="_id">
+      <view class="card-head">
+        <text class="company">{{item.expressCompany || '快递包裹'}}</text>
+        <text class="station">{{item.stationName || '驿站'}}</text>
+      </view>
+      <view class="card-row">
+        <text class="label">取件码</text>
+        <text class="code" selectable>{{item.pickupCode}}</text>
+        <t-button theme="primary" variant="outline" size="small" content="复制" data-code="{{item.pickupCode}}" bind:tap="onCopyCode" />
+      </view>
+      <view class="card-row">
+        <text class="label">货架</text>
+        <text class="value">{{item.shelfNo || '-'}}</text>
+      </view>
+      <view class="card-row">
+        <text class="label">收件人</text>
+        <text class="value">{{item.maskedName || '-'}}</text>
+      </view>
+      <view class="card-actions">
+        <t-button theme="success" size="small" content="标记已取" data-id="{{item._id}}" data-status="picked" bind:tap="onSetStatus" />
+      </view>
+    </view>
+  </view>
+
+  <view class="list" wx:if="{{activeTab === 'picked'}}">
+    <view class="empty" wx:if="{{!loading && pickedList.length === 0}}">
+      <text>暂无已取记录</text>
+    </view>
+    <view class="card card--picked" wx:for="{{pickedList}}" wx:key="_id">
+      <view class="card-head">
+        <text class="company">{{item.expressCompany || '快递包裹'}}</text>
+        <text class="picked-tag">已取</text>
+      </view>
+      <view class="card-row">
+        <text class="label">取件码</text>
+        <text class="code code--dim" selectable>{{item.pickupCode}}</text>
+      </view>
+      <view class="card-row">
+        <text class="label">货架</text>
+        <text class="value">{{item.shelfNo || '-'}}</text>
+      </view>
+      <view class="card-actions">
+        <t-button theme="default" variant="outline" size="small" content="恢复待取" data-id="{{item._id}}" data-status="pending" bind:tap="onSetStatus" />
+      </view>
+    </view>
+  </view>
+
+  <view class="tabbar">
+    <view class="tabbar-item" bindtap="onQueryTab">
+      <image class="tabbar-icon" src="/assets/pickup-icons/data-search.png" mode="aspectFit" />
+      <text>查询</text>
+    </view>
+    <view class="tabbar-item" bindtap="onRecordsTab">
+      <image class="tabbar-icon" src="/assets/pickup-icons/lightbulb-circle.png" mode="aspectFit" />
+      <text>记录</text>
+    </view>
+    <view class="tabbar-item" bindtap="onMineTab">
+      <image class="tabbar-icon" src="/assets/pickup-icons/secured.png" mode="aspectFit" />
+      <text>我的</text>
+    </view>
+  </view>
+
+  <view wx:if="{{toastVisible}}" class="custom-toast">
+    <view class="custom-toast__icon">✓</view>
+    <text class="custom-toast__text">{{toastMessage}}</text>
+  </view>
+</view>

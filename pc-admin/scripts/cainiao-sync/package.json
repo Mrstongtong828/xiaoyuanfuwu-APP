@@ -1,0 +1,10 @@
+{
+  "name": "campus-cainiao-sync-agent",
+  "private": true,
+  "version": "3.2.0",
+  "type": "module",
+  "dependencies": {
+    "playwright-core": "^1.48.0",
+    "xlsx": "^0.18.5"
+  }
+}

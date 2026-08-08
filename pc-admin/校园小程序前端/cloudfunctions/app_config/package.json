@@ -1,0 +1,9 @@
+{
+  "name": "app_config",
+  "version": "1.0.0",
+  "description": "新手引导与数据标准化配置云函数（隐私号教程 + 标准地址前缀）",
+  "main": "index.js",
+  "dependencies": {
+    "wx-server-sdk": "~2.6.3"
+  }
+}

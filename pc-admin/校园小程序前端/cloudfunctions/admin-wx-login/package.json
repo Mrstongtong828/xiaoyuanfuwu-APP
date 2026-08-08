@@ -1,0 +1,9 @@
+{
+  "name": "admin-wx-login",
+  "version": "1.0.0",
+  "description": "微信扫码登录 - 后台管理系统",
+  "main": "index.js",
+  "dependencies": {
+    "wx-server-sdk": "~2.6.3"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "envId": "cloudbase-d8gtw42z6fee2ec90",
+  "functionRoot": "./校园小程序前端/cloudfunctions",
+  "functions": [
+    {
+      "name": "pickup",
+      "timeout": 10,
+      "memorySize": 256,
+      "runtime": "Nodejs18.15",
+      "envVariables": {
+        "PICKUP_ADMIN_IDS": "2084105853846872065"
+      }
+    },
+    {
+      "name": "fetch_proxy",
+      "timeout": 20,
+      "memorySize": 256,
+      "runtime": "Nodejs18.15",
+      "envVariables": {
+        "FETCH_TIMEOUT_MS": "10000",
+        "FETCH_CACHE_DAYS": "7",
+        "TEST_PHONE_SUFFIX": "0000"
+      }
+    },
+    {
+      "name": "credential_keeper",
+      "timeout": 120,
+      "memorySize": 128,
+      "runtime": "Nodejs18.15",
+      "envVariables": {
+        "TEST_PHONE_SUFFIX": "0000"
+      },
+      "triggers": [
+        {
+          "name": "every30Minutes",
+          "type": "timer",
+          "config": "0 0/30 * * * * *"
+        }
+      ]
+    },
+    {
+      "name": "membership",
+      "timeout": 20,
+      "memorySize": 256,
+      "runtime": "Nodejs18.15",
+      "envVariables": {}
+    },
+    {
+      "name": "sms",
+      "timeout": 10,
+      "memorySize": 256,
+      "runtime": "Nodejs18.15",
+      "envVariables": {}
+    },
+    {
+      "name": "app_config",
+      "timeout": 10,
+      "memorySize": 256,
+      "runtime": "Nodejs18.15",
+      "envVariables": {}
+    }
+  ]
+}
